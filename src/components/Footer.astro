@@ -28,10 +28,7 @@ const socialLinks = [
   }
 ];
 
-// Spotify credentials from environment variables
-const SPOTIFY_CLIENT_ID = import.meta.env.SPOTIFY_CLIENT_ID;
-const SPOTIFY_CLIENT_SECRET = import.meta.env.SPOTIFY_CLIENT_SECRET;
-const REFRESH_TOKEN = import.meta.env.SPOTIFY_REFRESH_TOKEN;
+
 ---
 
 <footer class="relative mt-20 overflow-hidden border-t border-zinc-100 dark:border-zinc-800 theme-transition-all">
@@ -177,10 +174,15 @@ const REFRESH_TOKEN = import.meta.env.SPOTIFY_REFRESH_TOKEN;
 
 <script>
   // Spotify API integration
-  const SPOTIFY_CLIENT_ID = "5bf615754c0540fb91eb8e0bdd559530";
-  const SPOTIFY_CLIENT_SECRET = "0d4ff8da113d4f919708f89b4d932add";
-  const REFRESH_TOKEN = 'AQBcbskr8ow1vRkKHvUA-vQeyqt2TVrCR3iMD9XWn-lHS4oWZ2OqQe9FdNzqWB5l64UteQc4VP9E4Gsb3O45vp5wAF6iZS6zTb04Y4EZmRPUWwjw28H9oZ_FkdXYN7wn79Q';
-  
+  // const SPOTIFY_CLIENT_ID = import.meta.env.PUBLIC_SPOTIFY_CLIENT_ID;
+  // console.log(SPOTIFY_CLIENT_ID)
+  // const SPOTIFY_CLIENT_ID = "7296033a09d94b9ab8fa2e1730f27711";
+  // const SPOTIFY_CLIENT_SECRET = "6ce62c2891dc493f8348df3ba496efdd";
+  // const REFRESH_TOKEN = 'AQD9iYQgagU2o3Zpcmd_0UEd-uZb4Xm1qJJMKkvxtrbNAqClSgjfb7fLQY4_xq7f8xhPLXmeb3KxWmO4zW0woM8hHEXPaxn55n_z0CWjxd4nkeYFOtBoFin86IXhChDcwGI';
+  // Spotify credentials from environment variables
+  const SPOTIFY_CLIENT_ID = import.meta.env.SPOTIFY_CLIENT_ID;
+  const SPOTIFY_CLIENT_SECRET = import.meta.env.SPOTIFY_CLIENT_SECRET;
+  const REFRESH_TOKEN = import.meta.env.SPOTIFY_REFRESH_TOKEN;
   // Cache for current track
   let currentTrackId = null;
   // Change the type declaration to allow for Timer/number
